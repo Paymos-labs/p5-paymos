@@ -1,0 +1,73 @@
+{
+  "name": "p5-paymos",
+  "version": "1.0.0",
+  "description": "Zero-dependency p5.js library for Paymos crypto checkout cards, canvas status badges, scannable QR codes, canonical currency/network catalogs, and Paymos Merchant API v1 crypto utilities.",
+  "license": "MIT",
+  "author": {
+    "name": "Paymos Labs",
+    "email": "support@paymos.io",
+    "url": "https://paymos.io"
+  },
+  "homepage": "https://paymos.io/docs/overview",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Paymos-labs/p5-paymos.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Paymos-labs/p5-paymos/issues",
+    "email": "support@paymos.io"
+  },
+  "main": "./dist/p5.paymos.js",
+  "module": "./src/p5.paymos.mjs",
+  "browser": "./dist/p5.paymos.js",
+  "unpkg": "./dist/p5.paymos.js",
+  "jsdelivr": "./dist/p5.paymos.js",
+  "types": "./types/p5.paymos.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/p5.paymos.d.ts",
+      "browser": {
+        "import": "./src/p5.paymos.mjs",
+        "require": "./dist/p5.paymos.js",
+        "default": "./dist/p5.paymos.js"
+      },
+      "import": "./src/p5.paymos.mjs",
+      "require": "./dist/p5.paymos.js"
+    }
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "types/",
+    "examples/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "p5",
+    "p5js",
+    "p5.js",
+    "p5-library",
+    "creative-coding",
+    "paymos",
+    "crypto-payments",
+    "checkout",
+    "qr-code",
+    "usdt",
+    "usdc",
+    "usd1",
+    "dai",
+    "xaut"
+  ]
+}
